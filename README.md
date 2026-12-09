@@ -16,6 +16,40 @@ https://github.com/http-party/http-server | https://www.npmjs.com/package/http-s
 
 ### Installation
 
+#### Debian and Ubuntu (apt)
+
+Requires Python 3.9 or newer (Debian 11+, Ubuntu 22.04+).
+
+Add the repository (one time):
+
+```bash
+sudo apt update && sudo apt install -y curl ca-certificates
+sudo install -d /etc/apt/keyrings
+curl -fsSL https://leogps.github.io/bottle-sipper/bottle-sipper.gpg | sudo tee /etc/apt/keyrings/bottle-sipper.gpg >/dev/null
+echo "deb [signed-by=/etc/apt/keyrings/bottle-sipper.gpg] https://leogps.github.io/bottle-sipper ./" | sudo tee /etc/apt/sources.list.d/bottle-sipper.list
+```
+
+Install:
+
+```bash
+sudo apt update && sudo apt install bottle-sipper
+```
+
+Upgrade:
+
+```bash
+sudo apt update && sudo apt install --only-upgrade bottle-sipper
+```
+
+Uninstall, and remove the repository:
+
+```bash
+sudo apt remove bottle-sipper
+sudo rm /etc/apt/sources.list.d/bottle-sipper.list /etc/apt/keyrings/bottle-sipper.gpg
+```
+
+#### Standalone executable
+
 Download executable for your platform here:
 
 * [Latest Release](https://github.com/leogps/bottle-sipper/releases/tag/exe_v0.1.33-1)
